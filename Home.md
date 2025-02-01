@@ -5,7 +5,7 @@ If you're looking for the MarrowSDK wiki, you can find it [here](https://github.
 ### Requirements
 ***
 - Unity Version `2021.3.16f1`
-- Only SLZ-URP compatible shaders will render properly
+- Marrow SDK
 - Basic Unity Knowledge
 - Basic C# Knowledge
 
