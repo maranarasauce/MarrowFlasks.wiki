@@ -54,6 +54,6 @@ The Flask has two important elements: Elixirs and Ingredients.
   Elixirs are the code loaded into the game during runtime, and Ingredients are what the Elixirs referenced when being stirred.
 If you would like to add any more Elixirs, you can drag the script from the Project window into the `Drop Elixirs Here to Add` field in the Flask inspector or press `Add All from Open Scenes` to add any Elixirs from the scene that have not been included in the Flask.  
 
-## Stirring
-To test the Flask’s stability before packing it into a pallet, click Stir Flask in the Flask inspector. It will compile all Elixirs from the Flask Label, and open the compiled compiled directory once completed.  
-If no errors are found, the Flask can be safely packed into a pallet and dragged into the Mods folder like any other pallet mod.
+## Taste Testing
+To test the Flask’s stability before packing it into a pallet, click `Taste Test Flask` in the Flask inspector's Debugging section. It will compile all Elixirs from the Flask Label, and open the compiled compiled directory once completed.  
+If no errors are found, the Flask can be safely packed into a pallet and dragged into the Mods folder like any other pallet mod. This is done automatically when you pack a Pallet, but if you only want to compile the Flask you can click `Pack Flask into Pallet` in the Flask inspector's Debugging section.
